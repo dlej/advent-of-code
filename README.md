@@ -44,3 +44,9 @@ Day 3 was my first big PEG use case. I was able to write both parts as a generic
 Day 4 was a fun opportunity for concurrency. For part 2, I created concurrent "bots" at each location waiting for other rolls to be removed. Pretty fun solution, and it was quite a bit faster than my first naive loop of checking all accessibility statuses after removing all accessible rolls, while also feeling like less bookkeeping than updating a set of accessible rolls.
 
 Day 10 was a tough one to do in pure Janet without any linear algebra primitives. After spending way too much time trying to code Gaussian elimination from scratch (and running into some weird behavior in `spork`'s math library?), and then realizing that pure brute force wouldn't cut it for Part 2, I gave up on pure Janet and instead used Janet to call [SCIP](https://scipopt.org/). Fun stuff, and fast! I had never seen the slack variable trick for optimizing over GF(2): $x_1 + x_2 + x_3 = y$ becomes $x_1 + x_2 + x_3 - 2 s = y$ for $s \geq 0$, which makes ordinary addition become XOR when $x_i$ are binary.
+
+## 2026
+
+**Language:** At work this year I found myself solving a lot of constrained integer optimization problems and have done a lot with CP-SAT. I'm going to try to see how much of each problem I can encode as an integer linear program. I'm using Python to parse the input and set up the actual optimization problems, and trying to let CP-SAT do the rest. Sometimes the optimizations are trivial propagations of logical values, but I'm trying to make them as interesting as I can.
+
+Day 3 was my first encounter with combinatorial explosion. I had to pre-filter the optimization variables very aggressively in Python first, and then use CP-SAT to count quartets of trees that form at least 4 pairs from complentary side shapes.
