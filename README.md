@@ -50,3 +50,6 @@ Day 10 was a tough one to do in pure Janet without any linear algebra primitives
 **Language:** At work this year I found myself solving a lot of constrained integer optimization problems and have done a lot with CP-SAT. I'm going to try to see how much of each problem I can encode as an integer linear program. I'm using Python to parse the input and set up the actual optimization problems, and trying to let CP-SAT do the rest. Sometimes the optimizations are trivial propagations of logical values, but I'm trying to make them as interesting as I can.
 
 Day 3 was my first encounter with combinatorial explosion. I had to pre-filter the optimization variables very aggressively in Python first, and then use CP-SAT to count quartets of trees that form at least 4 pairs from complentary side shapes.
+
+Day 4 really let CP-SAT shine. All I had to do was encode equality constraints on repeated digits for each possible length, and then optimize over lengths. Very straightforward. It took a minute or two to run for part 2, batching possible lengths. Otherwise no major pre-filtering required.
+ 
