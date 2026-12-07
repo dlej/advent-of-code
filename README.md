@@ -52,4 +52,7 @@ Day 10 was a tough one to do in pure Janet without any linear algebra primitives
 Day 3 was my first encounter with combinatorial explosion. I had to pre-filter the optimization variables very aggressively in Python first, and then use CP-SAT to count quartets of trees that form at least 4 pairs from complentary side shapes.
 
 Day 4 really let CP-SAT shine. All I had to do was encode equality constraints on repeated digits for each possible length, and then optimize over lengths. Very straightforward. It took a minute or two to run for part 2, batching possible lengths. Otherwise no major pre-filtering required.
- 
+
+In Day 5 I admittedly could not be bothered to use CP-SAT for Part 1—what is there to solve in an enumeration challenge like that? Part 2 however was a piece of cake with CP-SAT, avoiding any need to iterate recursively myself.
+
+Day 6 was an interesting one; for Part 1 I used CP-SAT to implement shortest path distances from a corner to find the middle defined by local neighborhood rules. I also used local rules for Part 2, but this time defining local topological properties for all nodes with 3 or 4 edges (e.g., there must be a pair of neighbors for x and a different pair for y where the coordinate steps up/down by 1). Funny thing about that is that actually my chosen rules don't uniquely identify the coordinates for the 3x3 test example provided, but it works for larger grids like my actual input.
