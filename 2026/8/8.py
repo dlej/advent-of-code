@@ -1,5 +1,4 @@
 from math import isqrt
-from itertools import combinations
 from pathlib import Path
 
 from ortools.sat.python import cp_model
@@ -54,7 +53,7 @@ def get_password(start):
         model.add(vs[name] == vs[source_name])
 
     solver = cp_model.CpSolver()
-    status = solver.solve(model)
+    solver.solve(model)
 
     values = {k: solver.value(v) for k, v in vs.items()}
     password = "".join(
