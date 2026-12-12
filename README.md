@@ -59,3 +59,4 @@ Day 6 was an interesting one; for Part 1 I used CP-SAT to implement shortest pat
 
 From looking at Reddit, it seems like Day 7 may have actually required some implicit linear system solving for Part 2. I wouldn't know; with CP-SAT I was throwing ILP at it anyway. Only thing that tripped me up was I was not getting a feasible solution until I adjusted to allow for half values, which the puzzle description hadn't suggested was valid.
 
+Sadly Day 11 would not admit a CP-SAT solution for Part 2 that I could think of. I did shoehorn Part 1 into CP-SAT as an exercise.
