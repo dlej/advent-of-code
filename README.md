@@ -64,3 +64,5 @@ Day 9 was surprisingly more difficult for Part 1 with CP-SAT than Part 2, becaus
 Day 10 couldn't support CP-SAT for Part 2 due to inability to enumerate the search space, but I did use it for Part 1 and for my flood fill heuristic for Part 2.
 
 Sadly Day 11 would not admit a CP-SAT solution for Part 2 that I could think of. I did shoehorn Part 1 into CP-SAT as an exercise.
+
+I had a CP-SAT version of Day 12 going at the start, but it was significantly slower than BFS, so I just switched to that to save time.

@@ -1,4 +1,3 @@
-from math import isqrt
 from pathlib import Path
 
 from ortools.sat.python import cp_model
